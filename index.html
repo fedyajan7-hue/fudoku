@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fudoku — Privacy Policy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap');
+
+  :root {
+    --bg:      #faf8f4;
+    --surface: #ffffff;
+    --text:    #1a1410;
+    --muted:   #7a6a58;
+    --accent:  #8b4513;
+    --border:  #e8e0d4;
+    --light:   #f4ede4;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 40px 0;
+    text-align: center;
+  }
+
+  .header-icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+
+  .header-sub {
+    font-size: 14px;
+    color: var(--muted);
+    letter-spacing: 1px;
+  }
+
+  .lang-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .lang-tab {
+    padding: 6px 16px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    background: var(--bg);
+    color: var(--muted);
+    transition: all 0.2s;
+  }
+
+  .lang-tab.active {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 60px 32px;
+  }
+
+  .updated {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 20px;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 48px;
+  }
+
+  .section {
+    margin-bottom: 48px;
+  }
+
+  .section h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--text);
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+  }
+
+  .section h2 span {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    background: var(--accent);
+    color: white;
+    border-radius: 50%;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 28px;
+    margin-right: 10px;
+    vertical-align: middle;
+  }
+
+  p { margin-bottom: 14px; color: var(--text); }
+
+  ul {
+    margin: 12px 0 16px 20px;
+    color: var(--text);
+  }
+
+  li { margin-bottom: 6px; }
+
+  .highlight {
+    background: var(--light);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+    font-size: 15px;
+  }
+
+  .contact-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    margin-top: 48px;
+  }
+
+  .contact-box h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .contact-email {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 24px;
+    background: var(--accent);
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* Language switching */
+  .lang-content { display: none; }
+  .lang-content.active { display: block; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <span class="header-icon">🔒</span>
+  <h1>Privacy Policy</h1>
+  <div class="header-sub">FUDOKU · fedyajan</div>
+  <div class="lang-tabs">
+    <div class="lang-tab active" onclick="switchLang('en', this)">English</div>
+    <div class="lang-tab" onclick="switchLang('ru', this)">Русский</div>
+    <div class="lang-tab" onclick="switchLang('uz', this)">O'zbek</div>
+  </div>
+</div>
+
+<!-- ── ENGLISH ── -->
+<div class="container">
+<div id="lang-en" class="lang-content active">
+
+  <div class="updated">📅 Last updated: March 22, 2026 · Effective immediately</div>
+
+  <div class="section">
+    <h2><span>1</span>Introduction</h2>
+    <p>Welcome to <strong>Fudoku</strong> ("we", "our", "the game"), developed by <strong>fedyajan</strong>. This Privacy Policy explains how we handle information when you use our mobile game available on Google Play and App Store.</p>
+    <div class="highlight">We are committed to protecting your privacy. Fudoku is designed to work with minimal data collection.</div>
+  </div>
+
+  <div class="section">
+    <h2><span>2</span>Data We Collect</h2>
+    <p>Fudoku collects only the minimum data necessary to provide the game experience:</p>
+    <ul>
+      <li><strong>Game progress</strong> — scores, unlocked content, saved games (stored locally on your device)</li>
+      <li><strong>Settings</strong> — language preference, sound/vibration settings (stored locally)</li>
+      <li><strong>Advertising data</strong> — collected by Unity Ads SDK (see section 4)</li>
+      <li><strong>Purchase data</strong> — handled by Unity IAP and Google Play / App Store</li>
+    </ul>
+    <p>We do <strong>not</strong> collect: your name, email, location, contacts, photos, or any personal identifiers.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>3</span>How We Use Data</h2>
+    <ul>
+      <li>To save and restore your game progress</li>
+      <li>To display advertisements through Unity Ads</li>
+      <li>To process in-app purchases (No Ads removal)</li>
+      <li>To improve game performance and fix bugs</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span>4</span>Third-Party Services</h2>
+    <p>Fudoku uses the following third-party services which may collect data according to their own privacy policies:</p>
+    <ul>
+      <li><strong>Unity Ads</strong> — advertising platform. May collect device identifiers for ad targeting. <a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Privacy Policy</a></li>
+      <li><strong>Unity IAP</strong> — in-app purchases. Processes via Google Play or App Store.</li>
+      <li><strong>Google Play Services</strong> — leaderboards, achievements (if enabled).</li>
+    </ul>
+    <div class="highlight">You can opt out of personalized ads in your device settings: Settings → Google → Ads → Opt out of Ads Personalization.</div>
+  </div>
+
+  <div class="section">
+    <h2><span>5</span>Children's Privacy</h2>
+    <p>Fudoku is rated for users aged <strong>12 and above</strong>. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information, please contact us and we will delete it immediately.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>6</span>Data Storage & Security</h2>
+    <p>All game data is stored <strong>locally on your device</strong> using Unity PlayerPrefs. We do not operate external servers that store your personal data. Uninstalling the game will remove all locally stored data.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>7</span>Your Rights</h2>
+    <ul>
+      <li>You can reset all game data by uninstalling the app</li>
+      <li>You can disable personalized ads in device settings</li>
+      <li>You can contact us to request data deletion</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span>8</span>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify users of significant changes by updating the "Last updated" date. Continued use of the game after changes constitutes acceptance.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Questions?</h3>
+    <p style="color:var(--muted); font-size:15px">Contact us for any privacy-related questions</p>
+    <span class="contact-email">fedyajan7 [at] gmail.com</span>
+  </div>
+
+</div>
+
+<!-- ── RUSSIAN ── -->
+<div id="lang-ru" class="lang-content">
+
+  <div class="updated">📅 Последнее обновление: 22 марта 2026 · Вступает в силу немедленно</div>
+
+  <div class="section">
+    <h2><span>1</span>Введение</h2>
+    <p>Добро пожаловать в <strong>Fudoku</strong> — мобильную игру разработанную <strong>fedyajan</strong>. Настоящая Политика конфиденциальности объясняет как мы обрабатываем информацию при использовании нашей игры.</p>
+    <div class="highlight">Мы уважаем вашу конфиденциальность. Fudoku разработан с минимальным сбором данных.</div>
+  </div>
+
+  <div class="section">
+    <h2><span>2</span>Какие данные мы собираем</h2>
+    <p>Fudoku собирает только минимально необходимые данные:</p>
+    <ul>
+      <li><strong>Прогресс игры</strong> — очки, открытый контент, сохранения (хранятся локально)</li>
+      <li><strong>Настройки</strong> — язык, звук, вибрация (хранятся локально)</li>
+      <li><strong>Рекламные данные</strong> — собираются Unity Ads SDK (см. раздел 4)</li>
+      <li><strong>Данные покупок</strong> — обрабатываются Unity IAP и Google Play / App Store</li>
+    </ul>
+    <p>Мы <strong>не собираем</strong>: ваше имя, email, геолокацию, контакты, фотографии или личные идентификаторы.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>3</span>Как мы используем данные</h2>
+    <ul>
+      <li>Для сохранения и восстановления прогресса игры</li>
+      <li>Для показа рекламы через Unity Ads</li>
+      <li>Для обработки покупок внутри приложения</li>
+      <li>Для улучшения производительности и исправления ошибок</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span>4</span>Сторонние сервисы</h2>
+    <p>Fudoku использует следующие сторонние сервисы со своими политиками конфиденциальности:</p>
+    <ul>
+      <li><strong>Unity Ads</strong> — рекламная платформа. Может собирать идентификаторы устройства.</li>
+      <li><strong>Unity IAP</strong> — покупки обрабатываются через Google Play или App Store.</li>
+      <li><strong>Google Play Services</strong> — таблицы лидеров, достижения.</li>
+    </ul>
+    <div class="highlight">Вы можете отказаться от персонализированной рекламы: Настройки → Google → Реклама → Отказаться от персонализации.</div>
+  </div>
+
+  <div class="section">
+    <h2><span>5</span>Защита детей</h2>
+    <p>Fudoku предназначен для пользователей <strong>от 12 лет</strong>. Мы не собираем намеренно личные данные детей до 13 лет. Если вы считаете что ребёнок до 13 лет предоставил личные данные — свяжитесь с нами.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>6</span>Хранение данных</h2>
+    <p>Все игровые данные хранятся <strong>локально на вашем устройстве</strong> через Unity PlayerPrefs. Мы не используем внешние серверы для хранения ваших данных. Удаление игры удалит все сохранённые данные.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>7</span>Ваши права</h2>
+    <ul>
+      <li>Вы можете сбросить все данные удалив приложение</li>
+      <li>Вы можете отключить персонализированную рекламу в настройках устройства</li>
+      <li>Вы можете связаться с нами для удаления данных</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span>8</span>Изменения политики</h2>
+    <p>Мы можем обновлять эту Политику конфиденциальности. О существенных изменениях уведомляем обновлением даты. Продолжение использования игры означает принятие изменений.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Вопросы?</h3>
+    <p style="color:var(--muted); font-size:15px">Напишите нам по вопросам конфиденциальности</p>
+    <span class="contact-email">fedyajan7 [at] gmail.com</span>
+  </div>
+
+</div>
+
+<!-- ── UZBEK ── -->
+<div id="lang-uz" class="lang-content">
+
+  <div class="updated">📅 Oxirgi yangilanish: 22 mart 2026 · Darhol kuchga kiradi</div>
+
+  <div class="section">
+    <h2><span>1</span>Kirish</h2>
+    <p><strong>Fudoku</strong> — <strong>fedyajan</strong> tomonidan ishlab chiqilgan mobil o'yin. Ushbu Maxfiylik Siyosati o'yindan foydalanishda ma'lumotlarni qanday boshqarishimizni tushuntiradi.</p>
+    <div class="highlight">Biz sizning maxfiyligingizni hurmat qilamiz. Fudoku minimal ma'lumot to'plash bilan ishlab chiqilgan.</div>
+  </div>
+
+  <div class="section">
+    <h2><span>2</span>Qanday ma'lumotlar to'playmiz</h2>
+    <ul>
+      <li><strong>O'yin jarayoni</strong> — ballar, ochilgan kontent, saqlanmalar (qurilmada mahalliy saqlanadi)</li>
+      <li><strong>Sozlamalar</strong> — til, ovoz, tebranish (mahalliy saqlanadi)</li>
+      <li><strong>Reklama ma'lumotlari</strong> — Unity Ads SDK tomonidan to'planadi</li>
+      <li><strong>Xarid ma'lumotlari</strong> — Unity IAP va Google Play / App Store orqali</li>
+    </ul>
+    <p>Biz <strong>to'plamaymiz</strong>: ismingiz, email, joylashuv, kontaktlar yoki shaxsiy identifikatorlar.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>3</span>Uchinchi tomon xizmatlari</h2>
+    <ul>
+      <li><strong>Unity Ads</strong> — reklama platformasi</li>
+      <li><strong>Unity IAP</strong> — xaridlar Google Play yoki App Store orqali</li>
+      <li><strong>Google Play Services</strong> — liderlar jadvali</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span>4</span>Bolalar maxfiyligi</h2>
+    <p>Fudoku <strong>12 yoshdan</strong> yuqori foydalanuvchilar uchun. Biz 13 yoshdan kichik bolalardan ataylab shaxsiy ma'lumot to'plamaymiz.</p>
+  </div>
+
+  <div class="section">
+    <h2><span>5</span>Ma'lumotlarni saqlash</h2>
+    <p>Barcha o'yin ma'lumotlari <strong>qurilmangizda mahalliy saqlanadi</strong>. O'yinni o'chirish barcha saqlangan ma'lumotlarni o'chiradi.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Savollar?</h3>
+    <p style="color:var(--muted); font-size:15px">Maxfiylik bo'yicha savollar uchun murojaat qiling</p>
+    <span class="contact-email">fedyajan7 [at] gmail.com</span>
+  </div>
+
+</div>
+
+<div class="footer-note">
+  © 2026
